@@ -1,7 +1,3 @@
-# Get Snyk Organisation Details
-
-Lists Snyk Organisations in a Group and their Integrations.
-
 ## Features
 
 `get_orgs.py` - gathers Organisation information for entire Snyk Group. 
